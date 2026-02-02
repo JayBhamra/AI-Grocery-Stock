@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: system-ui, Arial;
+  background: #f5f7fb;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.topbar {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  background: #0f172a;
+  color: white;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+
+.badges {
+  display: flex;
+  gap: 10px;
+}
+
+.panel {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,.05);
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.card {
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.pill {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.blue { background: #e0f2fe; color: #0369a1; }
+.grey { background: #e5e7eb; color: #374151; }
+.green { background: #dcfce7; color: #166534; }
+.amber { background: #fef3c7; color: #92400e; }
+.red { background: #fee2e2; color: #991b1b; }
