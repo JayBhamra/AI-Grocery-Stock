@@ -3,6 +3,10 @@ console.log("✅ DASHBOARD RUNNING");
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
+const storeKey = "Store ID";
+const productKey = "Product ID";
+const categoryKey = "Category";
+
 export default function Dashboard() {
   const nav = useNavigate();
 
